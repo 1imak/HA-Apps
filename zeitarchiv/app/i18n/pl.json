@@ -392,7 +392,7 @@
       "one": "Rekordy w {archive_months} pliku miesięcznym",
       "few": "Rekordy w {archive_months} plikach miesięcznych",
       "many": "Rekordy w {archive_months} plikach miesięcznych",
-      "other": "Rekordy w {archive_months} pliku miesięcznego"
+      "other": "Rekordy w {archive_months} pliku miesięcznym"
     },
     "Betroffene Entitäten": "Encje objęte operacją",
     "mit physisch entfernbaren Daten": "z danymi do fizycznego usunięcia",
@@ -831,15 +831,15 @@
     "Höchstens {max} Werte erlaubt": "Dozwolone najwyżej {max} wartości",
     "„{part}“ ist keine Zahl. Bitte nur Zahlen eintragen, getrennt durch Semikolon.": "„{part}” nie jest liczbą. Wpisz tylko liczby rozdzielone średnikami.",
     "Bei eingeschaltetem „Werte ignorieren“ muss mindestens ein Wert eingetragen sein.": "Przy włączonym „Ignoruj wartości” trzeba wpisać co najmniej jedną wartość.",
-    "Überspringt Werte, die nach der Nachkommastellen-Regel dem Vorwert gleichen. Spätestens nach dem eingestellten Lebenszeichen bleibt trotzdem ein Wert erhalten.": "Pomija wartości, które według reguły miejsc po przecinku są równe poprzedniej. Najpóźniej po ustawionym sygnale życia wartość i tak zostaje zachowana.",
+    "Überspringt Werte, die nach der Nachkommastellen-Regel dem Vorwert gleichen. Spätestens nach dem eingestellten Lebenszeichen bleibt trotzdem ein Wert erhalten.": "Pomija wartości, które po zaokrągleniu do ustawionej liczby miejsc po przecinku są równe poprzedniej wartości. Wartość zostanie jednak zachowana najpóźniej po upływie ustawionego odstępu okresowego zapisu.",
     "3 Stunden": "3 godziny",
     "24 Stunden": "24 godziny",
-    "Lebenszeichen": "Sygnał życia",
+    "Lebenszeichen": "Okresowy zapis wartości",
     "Längster Abstand zwischen zwei gespeicherten Werten": "Najdłuższy odstęp między dwiema zapisanymi wartościami",
-    "Standard-Lebenszeichen": "Domyślny sygnał życia",
-    "Ungültiges Lebenszeichen des Wertänderungsfilters": "Nieprawidłowy sygnał życia filtra zmian wartości",
-    "Lebenszeichen des Wertfilters": "Sygnał życia filtra wartości",
-    "Standard-Lebenszeichen des Wertfilters": "Domyślny sygnał życia filtra wartości",
+    "Standard-Lebenszeichen": "Domyślny odstęp okresowego zapisu wartości",
+    "Ungültiges Lebenszeichen des Wertänderungsfilters": "Nieprawidłowy odstęp okresowego zapisu wartości w filtrze zmian wartości",
+    "Lebenszeichen des Wertfilters": "Odstęp okresowego zapisu wartości",
+    "Standard-Lebenszeichen des Wertfilters": "Domyślny odstęp okresowego zapisu wartości",
     "Betroffene Entitäten ({count})": "Encje objęte operacją ({count})",
     "Lücken: Gezählt werden Pausen zwischen empfangenen Werten, ab {since}. Davor gibt es bei dieser Entität keine Bewertung.": "Luki: liczone są przerwy między odebranymi wartościami, od {since}. Wcześniej ta encja nie ma oceny.",
     "Lücken: Gezählt werden Pausen zwischen empfangenen Werten, sobald der erste Wert eintrifft. Bis dahin gibt es hier keine Bewertung.": "Luki: przerwy między odebranymi wartościami są liczone od nadejścia pierwszej wartości. Do tego czasu nie ma tu oceny.",
@@ -863,7 +863,7 @@
     "Empfehlung übernehmen ({count})": "Zastosuj zalecenie ({count})",
     "Empfehlungen übernehmen ({count})": "Zastosuj zalecenia ({count})",
     "Entitäten, bei denen die Lücken-Erkennung zu empfindlich ist oder nicht geeignet scheint": "Encje, dla których wykrywanie luk jest zbyt czułe lub wydaje się nieodpowiednie",
-    "Erst {days} Tage beobachtet, für eine Empfehlung sind mindestens {minimum} nötig.": "Obserwowano dopiero {days} dni, zalecenie wymaga co najmniej {minimum}.",
+    "Erst {days} Tage beobachtet, für eine Empfehlung sind mindestens {minimum} nötig.": "Dotychczasowy czas obserwacji w dniach: {days}; do wyznaczenia zalecenia potrzeba co najmniej {minimum}.",
     "Könnte feiner sein": "Mogłoby być dokładniej",
     "Könnte gröber sein": "Mogłoby być mniej dokładnie",
     "Bei {current} nur {borderline} Grenzfälle je 30 Tage; schon {recommended} läge im Ziel (höchstens {target}).": "Przy {current} tylko {borderline} przypadków granicznych na 30 dni; już {recommended} mieściłoby się w celu (najwyżej {target}).",
@@ -895,11 +895,11 @@
     "Noch nicht gemessen; die Messung läuft im Hintergrund.": "Jeszcze nie zmierzono; pomiar działa w tle.",
     "Passt": "Pasuje",
     "Schon bei {current} {per30} Meldungen je 30 Tage, selbst bei 24 Stunden mehr als {target}: Die Entität sendet wohl nur bei Änderung.": "Już przy {current} {per30} zgłoszeń na 30 dni, nawet przy 24 godzinach więcej niż {target}: encja wysyła prawdopodobnie tylko przy zmianie.",
-    "Seit mehr als {days} Tagen kein Wert empfangen.": "Od ponad {days} dni nie odebrano żadnej wartości.",
+    "Seit mehr als {days} Tagen kein Wert empfangen.": "Nie odebrano żadnej wartości od ponad {days} d.",
     "Zu empfindlich": "Zbyt czułe",
     "Zu wenige Messwerte, nötig sind mindestens {minimum} Abstände.": "Za mało pomiarów, potrzeba co najmniej {minimum} odstępów.",
     "{count} Empfehlungen übernommen.": "Zastosowano zalecenia: {count}.",
-    "Wie die Lücken-Erkennung je Entität arbeitet und wie viele Lücken sie gefunden hat. Ohne Wertänderungsfilter und mit Rohdaten werden die Abstände zwischen gespeicherten Werten gezählt; mit Filter oder Auflösung die Pausen zwischen empfangenen Werten, unabhängig von Filter, Auflösung und Lebenszeichen. Die Zahl gilt zur eingestellten Schwelle; „–“ heißt noch nicht gemessen. „Empfohlen“ ist die kleinste Stufe, bei der die Entität in den letzten 60 Tagen höchstens etwa einmal pro Woche anschlagen würde; sie steht nach mindestens 14 Tagen Beobachtung bereit. Die Schwelle lässt sich hier für mehrere Entitäten zugleich setzen oder auf die Empfehlung stellen. Das ändert nur die Einstellung, keine Daten.": "Jak działa wykrywanie luk dla każdej encji i ile luk znalazło. Bez filtra zmian wartości i przy danych surowych liczone są odstępy między zapisanymi wartościami; z filtrem lub rozdzielczością – przerwy między odebranymi wartościami, niezależnie od filtra, rozdzielczości i sygnału życia. Liczba dotyczy ustawionego progu; „–” oznacza, że jeszcze nie zmierzono. „Zalecane” to najmniejszy stopień, przy którym encja w ostatnich 60 dniach reagowałaby najwyżej mniej więcej raz w tygodniu; jest dostępne po co najmniej 14 dniach obserwacji. Tutaj można ustawić próg dla wielu encji naraz lub przełączyć go na zalecany. Zmienia to tylko ustawienie, nie dane.",
+    "Wie die Lücken-Erkennung je Entität arbeitet und wie viele Lücken sie gefunden hat. Ohne Wertänderungsfilter und mit Rohdaten werden die Abstände zwischen gespeicherten Werten gezählt; mit Filter oder Auflösung die Pausen zwischen empfangenen Werten, unabhängig von Filter, Auflösung und Lebenszeichen. Die Zahl gilt zur eingestellten Schwelle; „–“ heißt noch nicht gemessen. „Empfohlen“ ist die kleinste Stufe, bei der die Entität in den letzten 60 Tagen höchstens etwa einmal pro Woche anschlagen würde; sie steht nach mindestens 14 Tagen Beobachtung bereit. Die Schwelle lässt sich hier für mehrere Entitäten zugleich setzen oder auf die Empfehlung stellen. Das ändert nur die Einstellung, keine Daten.": "Jak działa wykrywanie luk dla każdej encji i ile luk znalazło. Bez filtra zmian wartości i przy danych surowych liczone są odstępy między zapisanymi wartościami; z filtrem lub rozdzielczością – przerwy między odebranymi wartościami, niezależnie od filtra, rozdzielczości i odstępu okresowego zapisu wartości. Liczba dotyczy ustawionego progu; „–” oznacza, że jeszcze nie zmierzono. „Zalecane” to najmniejszy stopień, przy którym encja w ostatnich 60 dniach reagowałaby najwyżej mniej więcej raz w tygodniu; jest dostępne po co najmniej 14 dniach obserwacji. Tutaj można ustawić próg dla wielu encji naraz lub przełączyć go na zalecany. Zmienia to tylko ustawienie, nie dane.",
     "Alle auf der Seite auswählen": "Zaznacz wszystkie na stronie",
     "Aufzeichnung seit": "Rejestrowanie od",
     "Bei {count} Entität(en) wird die Lücken-Erkennung auf {new} gesetzt. Daten bleiben unverändert, und du kannst es danach rückgängig machen.": "Dla {count} encji wykrywanie luk zostanie ustawione na {new}. Dane pozostaną bez zmian, a później możesz to cofnąć.",
@@ -918,9 +918,9 @@
     "{count} Entitäten auf {new} gesetzt.": "Ustawiono {new} dla {count} encji.",
     "{count} Änderung(en) zurückgenommen. Die Lücken werden neu gemessen.": "Cofnięto zmiany: {count}. Luki zostaną zmierzone ponownie.",
     "„{name}“: Lücken-Erkennung von {old} auf {new} gesetzt.": "„{name}”: wykrywanie luk zmienione z {old} na {new}.",
-    "Auch wenn der Wert unverändert bleibt, wird spätestens nach dieser Zeit ein Wert gespeichert, damit die Entität nicht tot aussieht. Ein kürzeres Lebenszeichen speichert bei ruhigen Entitäten öfter. Die Lücken-Erkennung hängt nicht davon ab.": "Nawet jeśli wartość się nie zmienia, najpóźniej po tym czasie zapisywana jest wartość, aby encja nie wyglądała na martwą. Krótszy sygnał życia zapisuje częściej w przypadku spokojnych encji. Wykrywanie luk od tego nie zależy.",
-    "Gezählt werden Pausen zwischen empfangenen Werten, ab {since}. Wertänderungsfilter, Auflösung und Lebenszeichen ändern daran nichts; „1 Minute“ gilt wie „5 Minuten“.": "Liczone są przerwy między odebranymi wartościami, od {since}. Filtr zmian wartości, rozdzielczość i sygnał życia nic tu nie zmieniają; „1 minuta” liczy się jak „5 minut”.",
-    "Gezählt werden Pausen zwischen empfangenen Werten, sobald der erste Wert eintrifft. Wertänderungsfilter, Auflösung und Lebenszeichen ändern daran nichts; „1 Minute“ gilt wie „5 Minuten“.": "Liczone są przerwy między odebranymi wartościami, gdy tylko nadejdzie pierwsza wartość. Filtr zmian wartości, rozdzielczość i sygnał życia nic tu nie zmieniają; „1 minuta” liczy się jak „5 minut”.",
+    "Auch wenn der Wert unverändert bleibt, wird spätestens nach dieser Zeit ein Wert gespeichert, damit die Entität nicht tot aussieht. Ein kürzeres Lebenszeichen speichert bei ruhigen Entitäten öfter. Die Lücken-Erkennung hängt nicht davon ab.": "Nawet jeśli wartość się nie zmienia, zostanie zapisana najpóźniej po upływie tego czasu, aby encja nie wyglądała na nieaktywną. Krótszy odstęp okresowego zapisu oznacza częstsze zapisywanie wartości encji, których stan zmienia się rzadko. Nie wpływa to na wykrywanie luk w danych.",
+    "Gezählt werden Pausen zwischen empfangenen Werten, ab {since}. Wertänderungsfilter, Auflösung und Lebenszeichen ändern daran nichts; „1 Minute“ gilt wie „5 Minuten“.": "Liczone są przerwy między odebranymi wartościami, od {since}. Filtr zmian wartości, rozdzielczość i odstęp okresowego zapisu wartości nic tu nie zmieniają; „1 minuta” liczy się jak „5 minut”.",
+    "Gezählt werden Pausen zwischen empfangenen Werten, sobald der erste Wert eintrifft. Wertänderungsfilter, Auflösung und Lebenszeichen ändern daran nichts; „1 Minute“ gilt wie „5 Minuten“.": "Liczone są przerwy między odebranymi wartościami, gdy tylko nadejdzie pierwsza wartość. Filtr zmian wartości, rozdzielczość i odstęp okresowego zapisu wartości nic tu nie zmieniają; „1 minuta” liczy się jak „5 minut”.",
     "{_format_duration} ohne empfangenen Wert seit {_format_ts} (Schwellwert: {_format_duration2})": "{_format_duration} bez odebranej wartości od {_format_ts} (próg: {_format_duration2})",
     "{count} ausgewählt": "Zaznaczono: {count}",
     "Lücken-Erkennung": "Wykrywanie luk",
@@ -1366,7 +1366,7 @@
     "Nahtlose Schnittstelle": "Płynne przejście",
     "{cutover_label} · keine Quellenüberlappung": "{cutover_label} · brak nakładania się źródeł",
     "An der Schnittstelle bewusst verworfen": "Celowo odrzucone na przejściu",
-    "{raw_discarded_at_seam} Rohwerte · {stats_discarded_at_seam} Statistik-Werte": "{raw_discarded_at_seam} wartości surowych · {stats_discarded_at_seam} wartości statystyk",
+    "{raw_discarded_at_seam} Rohwerte · {stats_discarded_at_seam} Statistik-Werte": "Wartości surowe: {raw_discarded_at_seam} · wartości statystyczne: {stats_discarded_at_seam}",
     "Zustand an der Schnittstelle fortgeführt": "Stan kontynuowany na przejściu",
     "1 Rohwert-Anker": "1 kotwica wartości surowej",
     "Neue Monate (werden angelegt)": "Nowe miesiące (zostaną utworzone)",
@@ -1494,7 +1494,7 @@
     "bisher": "dotychczas",
     "läuft&hellip;": "trwa&hellip;",
     "Wiederholungen verdichten &mdash; Bestätigung": "Scal powtarzające się wartości &mdash; potwierdzenie",
-    "<strong style=\"color:var(--ink);\">{total_to_delete}</strong> gerundet gleiche Folgewerte würden entfernt. Wertänderungen und mindestens ein Lebenszeichen alle sechs Stunden bleiben erhalten.": "Kolejne wartości równe po zaokrągleniu, które zostałyby usunięte: <strong style=\"color:var(--ink);\">{total_to_delete}</strong>. Zmiany wartości i co najmniej jeden sygnał życia co sześć godzin zostaną zachowane.",
+    "<strong style=\"color:var(--ink);\">{total_to_delete}</strong> gerundet gleiche Folgewerte würden entfernt. Wertänderungen und mindestens ein Lebenszeichen alle sechs Stunden bleiben erhalten.": "Kolejne wartości równe po zaokrągleniu, które zostałyby usunięte: <strong style=\"color:var(--ink);\">{total_to_delete}</strong>. Zmiany wartości i co najmniej jeden zapis wartości co sześć godzin zostaną zachowane.",
     "Keine gerundet gleichen Folgewerte im aktuellen Zeitraum gefunden.": "Nie znaleziono kolejnych wartości równych po zaokrągleniu w bieżącym okresie.",
     "Der Index ist die SQLite-Datei <code>index.sqlite</code>. Er enthält Metadaten, Konfiguration und Betriebsverläufe, aber nicht die eigentlichen Messreihen: Rohwerte liegen im Hot Buffer und Archiv, Aggregate in den Rollups.": "Indeks to plik SQLite <code>index.sqlite</code>. Zawiera metadane, konfigurację i historię działania, ale nie właściwe serie pomiarowe: dane surowe znajdują się w buforze bieżących danych i archiwum, a wartości zagregowane w plikach agregatów.",
     "Dateigröße": "Rozmiar pliku",
@@ -1777,7 +1777,7 @@
     "Wartungsplaner reagiert nicht": "Harmonogram konserwacji nie odpowiada",
     "Seit {round} Minuten kein abgeschlossener Durchlauf des Wartungsplaners — Sicherungs-/Aufbewahrungspläne, Statistik-Schnappschüsse und Vorschauen könnten veraltet sein.": "Od {round} minut nie zakończył się żaden cykl mechanizmu planowania konserwacji — harmonogramy kopii zapasowych i kontroli okresu przechowywania, migawki statystyk i podglądy mogą być nieaktualne.",
     "Speicherindex-Abgleich reagiert nicht": "Uzgadnianie indeksu danych nie postępuje",
-    "Seit {round} Minuten kein Fortschritt beim Hintergrundabgleich des Speicherindex — möglicherweise an einer Entitäts-Sperre hängengeblieben.": "Od {round} minut brak postępu w uzgadnianiu indeksu danych w tle — możliwe, że zawiesiło się na blokadzie encji.",
+    "Seit {round} Minuten kein Fortschritt beim Hintergrundabgleich des Speicherindex — möglicherweise an einer Entitäts-Sperre hängengeblieben.": "Od {round} min nie ma postępu w uzgadnianiu indeksu danych w tle — możliwe, że zadanie oczekuje na zwolnienie blokady encji.",
     "Kurzzeitige Datenbank-Überlastung erkannt": "Wykryto chwilowe przeciążenie bazy danych",
     "{busy_events}× in den letzten 24h musste eine Datenbank-Operation abgebrochen werden, weil sie nicht rechtzeitig an die Reihe kam — trat z. B. bei einem laufenden VACUUM auf und hat sich von selbst gelöst.": "{busy_events}× w ciągu ostatnich 24 h przerwano operację bazy danych z powodu przekroczenia czasu oczekiwania — np. podczas wykonywania VACUUM. Problem ustąpił samoistnie.",
     "Kurzzeitige Speicherzugriffs-Überlastung erkannt": "Wykryto chwilowe przeciążenie dostępu do danych",
@@ -1868,7 +1868,7 @@
     "Demo-Daten vorhanden": "Obecne dane demo",
     "{format_size} unter <DATA_DIR>/demo — Demo-Modus ist deaktiviert, die Daten liegen ungenutzt.": "{format_size} w <DATA_DIR>/demo — tryb demo jest wyłączony, dane nie są używane.",
     "Backup reagiert nicht": "Kopia zapasowa nie odpowiada",
-    "Seit {round} Minuten kein Fortschritt beim laufenden Backup — möglicherweise an einer Entitäts-Sperre hängengeblieben.": "Od {round} minut brak postępu w trwającej kopii zapasowej — możliwe, że zawiesiła się na blokadzie encji.",
+    "Seit {round} Minuten kein Fortschritt beim laufenden Backup — möglicherweise an einer Entitäts-Sperre hängengeblieben.": "Od {round} min nie ma postępu w tworzeniu kopii zapasowej — możliwe, że zadanie oczekuje na zwolnienie blokady encji.",
     "Kein automatisches Backup eingerichtet": "Nie skonfigurowano automatycznej kopii zapasowej",
     "Es ist aktuell kein Zeitplan für regelmäßige Sicherungen aktiv.": "Obecnie nie jest aktywny żaden harmonogram regularnych kopii zapasowych.",
     "Import fehlgeschlagen": "Import nie powiódł się",
@@ -2079,7 +2079,7 @@
       "other": "nieaktywnej encji"
     },
     "inaktive Entitäten": "nieaktywne encje",
-    "ab {days} Tagen": "od {days} dni",
+    "ab {days} Tagen": "od {days} d",
     "Steht schon als Hauptwert": "Już jest wartością główną",
     "Alle gespeicherten Rohdatenpunkte": "Wszystkie zapisane surowe punkty danych",
     "Ein Punkt je 5 Minuten": "Jeden punkt na 5 minut",
@@ -2276,7 +2276,7 @@
     "Entity-ID fehlt": "Brak identyfikatora encji",
     "Entität nicht gefunden": "Nie znaleziono encji",
     "Entpackter Backup-Inhalt ist zu groß": "Rozpakowana zawartość kopii zapasowej jest za duża",
-    "Ergebnis überschreitet {max_rows} Rohwerte": "Wynik przekracza {max_rows} wartości surowych",
+    "Ergebnis überschreitet {max_rows} Rohwerte": "Wynik przekracza limit liczby wartości surowych: {max_rows}",
     "Index-Lock nicht innerhalb von {_timeout:g}s erhalten": "Nie uzyskano blokady indeksu w ciągu {_timeout:g}s",
     "Kein freier Backup-Dateiname verfügbar": "Brak wolnej nazwy pliku kopii zapasowej",
     "Kein freier Rollback-Verzeichnisname verfügbar": "Brak wolnej nazwy katalogu punktu przywracania",
@@ -2573,10 +2573,10 @@
     "Zeilen: {format_int} → {format_int2}": "Wiersze: {format_int} → {format_int2}",
     "{total_rows} Zeile physisch entfernt.": {
       "source_other": "{total_rows} Zeilen physisch entfernt.",
-      "one": "{total_rows} wiersz fizycznie usunięty.",
-      "few": "{total_rows} wiersze fizycznie usunięte.",
-      "many": "{total_rows} wierszy fizycznie usuniętych.",
-      "other": "{total_rows} wiersza fizycznie usunięto."
+      "one": "Fizycznie usunięto {total_rows} wiersz.",
+      "few": "Fizycznie usunięto {total_rows} wiersze.",
+      "many": "Fizycznie usunięto {total_rows} wierszy.",
+      "other": "Fizycznie usunięto {total_rows} wiersza."
     },
     "{count} Monatsdatei": {
       "source_other": "{count} Monatsdateien",
@@ -2592,7 +2592,7 @@
       "many": "Uporządkowano: {count} osieroconych znaczników usunięcia",
       "other": "Uporządkowano: {count} osieroconego znacznika usunięcia"
     },
-    "{format_value} Tage": "{format_value} dni",
+    "{format_value} Tage": "{format_value} d",
     "{count} bereits archivierter Monat": {
       "source_other": "{count} bereits archivierte Monate",
       "one": "{count} już zarchiwizowany miesiąc",
@@ -2601,7 +2601,7 @@
       "other": "{count} już zarchiwizowanego miesiąca"
     },
     "Symcon-Import": "Import z Symcon",
-    "{format_int} Statistik-Werte · {format_int2} Rohwerte": "{format_int} wartości statystyk · {format_int2} wartości surowych",
+    "{format_int} Statistik-Werte · {format_int2} Rohwerte": "Wartości statystyczne: {format_int} · wartości surowe: {format_int2}",
     "Statistik-Werte": "Wartości statystyk",
     "Keine {v} im gewählten Zeitraum gefunden": "Nie znaleziono: {v} w wybranym okresie",
     "Für diese Entität nicht unterstützt": "Nieobsługiwane dla tej encji",
@@ -2689,8 +2689,8 @@
     "Anfrage von einer fremden Website abgewiesen.": "Odrzucono żądanie z obcej witryny.",
     "Gleicher gerundeter Folgewert bei {precision} Nachkommastellen — wie Vorwert {_format_val} um {_format_ts}": "Ta sama zaokrąglona kolejna wartość przy {precision} miejscach po przecinku — jak poprzednia wartość {_format_val} o {_format_ts}",
     "Vorwert {previous_value:.12g} → {value:.12g}; Rückgang um {difference:.12g}": "Poprzednia wartość {previous_value:.12g} → {value:.12g}; spadek o {difference:.12g}",
-    "{days} Tage {hours} Std.": "{days} dni {hours} godz.",
-    "{days} Tage": "{days} dni",
+    "{days} Tage {hours} Std.": "{days} d {hours} h",
+    "{days} Tage": "{days} d",
     "Vorwert {previous_value:.12g} → {value:.12g}; Rückgang um {difference:.12g} ({percentage:.1f} %)": "Poprzednia wartość {previous_value:.12g} → {value:.12g}; spadek o {difference:.12g} ({percentage:.1f} %)",
     "{len}× derselbe Zeitstempel — Werte: {formatted_values}": "{len}× ten sam znacznik czasu — wartości: {formatted_values}",
     "{len}× derselbe Zeitstempel — Werte: ": "{len}× ten sam znacznik czasu — wartości: ",
@@ -2930,7 +2930,7 @@
     "Zielauflösung: {target}": "Rozdzielczość docelowa: {target}",
     "automatisch": "automatycznie",
     "fehlgeschlagen": "niepowodzenie",
-    "{count} Tage": "{count} dni",
+    "{count} Tage": "Liczba dni: {count}",
     "Bei einem davon kehrt der Stand zurück, das sieht nach einem Fehlwert aus.": {
       "source_other": "Bei {count} davon kehrt der Stand zurück, das sieht nach Fehlwerten aus.",
       "one": "Przy jednym z nich stan wraca, co wygląda na błędną wartość.",
@@ -2993,7 +2993,7 @@
     "Einstellen ›": "Ustaw ›",
     "Einstellungen ›": "Ustawienia ›",
     "in 1 Tag": "za 1 dzień",
-    "in {count} Tagen": "za {count} dni",
+    "in {count} Tagen": "za {count} d",
     "wird ab {date} entfernt": "zostanie usunięte od {date}",
     "wird ab {date} entfernt, {in_days}": "zostanie usunięte od {date}, {in_days}",
     "wird beim nächsten Lauf entfernt": "zostanie usunięte przy następnym przebiegu",
@@ -3023,7 +3023,7 @@
       "many": "{n} dni",
       "other": "{n} dnia"
     },
-    "{n} Tage": "{n} dni",
+    "{n} Tage": "Liczba dni: {n}",
     "{n} Std.": "{n} godz.",
     "{n} Min.": "{n} min",
     "{n} Sek.": "{n} s",
@@ -3450,7 +3450,7 @@
     "Keine Abhängigkeiten": "Brak zależności",
     "Kacheln auf fehlende Entitäten werden übersprungen: {n}": "Kafelki brakujących encji zostaną pominięte: {n}",
     "Kacheln auf fehlende Entitäten werden übersprungen: {n}.": "Kafelki brakujących encji zostaną pominięte: {n}.",
-    "Entitäten aus dem Backup: {n} ({rows} Zeilen)": "Encje z kopii zapasowej: {n} ({rows} wierszy)",
+    "Entitäten aus dem Backup: {n} ({rows} Zeilen)": "Encje z kopii zapasowej: {n} (liczba wierszy: {rows})",
     "Davon neu angelegt: {n}": "W tym nowo utworzone: {n}",
     "Dashboards: {n}": "Panele: {n}",
     "Charts: {n}": "Wykresy: {n}",
@@ -3888,7 +3888,7 @@
     "Nichts gefunden. Alle Begriffe müssen in Name, ID, Gerät, Bereich oder Plattform vorkommen.": "Nic nie znaleziono. Wszystkie wyrazy muszą występować w nazwie, ID, urządzeniu, obszarze lub platformie.",
     "Passt auf das Muster „{value}“, das der Zeitarchiv-Assistent hinzugefügt hat.": "Pasuje do wzorca „{value}”, który dodał asystent Zeitarchiv.",
     "Suche": "Szukaj",
-    "Suche „{query}“: {count} Entitäten kommen neu in die Auswahl der Zeitarchiv-Integration.": "Wyszukiwanie „{query}”: {count} encji zostanie dodanych do wyboru integracji Zeitarchiv.",
+    "Suche „{query}“: {count} Entitäten kommen neu in die Auswahl der Zeitarchiv-Integration.": "Wyszukiwanie „{query}”: liczba encji do dodania do wyboru integracji Zeitarchiv: {count}.",
     "Suche: „{query}“": "Wyszukiwanie: „{query}”",
     "Textentitäten werden von Mustern nie erfasst.": "Wzorce nigdy nie obejmują encji tekstowych.",
     "Treffer": "Wyniki",
@@ -4319,7 +4319,7 @@
     "{kept} Backup(s) sind noch nicht auf das externe Ziel übertragen und bleiben liegen.": "Kopie zapasowe jeszcze nieprzeniesione do lokalizacji zewnętrznej pozostają: {kept}.",
     "Eine Tabelle darf höchstens {limit} Spalten haben": "Tabela może mieć najwyżej {limit} kolumn",
     "Eine Tabelle darf höchstens {limit} verschiedene Entitäten enthalten (jetzt {count})": "Tabela może zawierać najwyżej {limit} różnych encji (obecnie {count})",
-    "Die Tabelle ist zu groß für die Abfrage (höchstens {entities} Entitäten und {columns} Spalten)": "Tabela jest za duża dla zapytania (najwyżej {entities} encji i {columns} kolumn)",
+    "Die Tabelle ist zu groß für die Abfrage (höchstens {entities} Entitäten und {columns} Spalten)": "Tabela jest zbyt duża dla zapytania (limity: liczba encji — {entities}, liczba kolumn — {columns})",
     "Abgelehnt: Benutzerkonto ohne Administratorrechte": "Odrzucono: konto użytkownika bez uprawnień administratora",
     "Benutzerkonten ohne Administratorrechte dürfen nur die Energieübersicht und die Meldungen abrufen, keine einzelnen Entitäten (wie bei der Karte). Verbraucher und Erzeuger, die du nicht freigegeben hast, erscheinen dort nur als „Other (not shared)“.": "Konta użytkowników bez uprawnień administratora mogą pobierać tylko przegląd energii i komunikaty, bez pojedynczych encji (jak w przypadku karty). Odbiorniki i wytwórcy, których nie udostępniono, pojawiają się tam tylko jako „Other (not shared)”.",
     "Datei:": "Plik:",
@@ -4400,10 +4400,10 @@
     },
     "{count} markierter Wert": {
       "source_other": "{count} markierte Werte",
-      "one": "{count} zaznaczona wartość",
-      "few": "{count} zaznaczone wartości",
-      "many": "{count} zaznaczonych wartości",
-      "other": "{count} zaznaczonej wartości"
+      "one": "{count} oznaczona wartość",
+      "few": "{count} oznaczone wartości",
+      "many": "{count} oznaczonych wartości",
+      "other": "{count} oznaczonej wartości"
     },
     "Darstellung der Wetterlage": "Układ sytuacji pogodowej",
     "Kachelstil": "Styl kafelków",
@@ -4652,7 +4652,7 @@
     "Nicht automatisch:": "Nie automatycznie:",
     "Nichts zu markieren.": "Nic do oznaczenia.",
     "Nur bei gleichem Wert": "Tylko przy tej samej wartości",
-    "Seit deinem letzten Besuch gab es {runs} Läufe mit zusammen {total} Werten.": "Od Twojej ostatniej wizyty było {runs} uruchomień, łącznie {total} wartości.",
+    "Seit deinem letzten Besuch gab es {runs} Läufe mit zusammen {total} Werten.": "Od ostatniej wizyty wykonano zadania (liczba: {runs}), obejmujące wartości (łącznie: {total}).",
     "Wie global": "Jak globalnie",
     "Wieder einbeziehen": "Uwzględnij ponownie",
     "Zurücknehmen geht, bis die automatische Bereinigung markierte Werte endgültig entfernt. Läufe ohne Fund erscheinen nicht.": "Cofnięcie jest możliwe, dopóki automatyczne czyszczenie nie usunie oznaczonych wartości na stałe. Uruchomienia bez znalezisk nie są wyświetlane.",
@@ -4705,24 +4705,24 @@
     "Von Hand abgelesen: Jeder Ablesezeitraum zählt zu dem Monat, in den die meisten seiner Tage fallen, und die Gradtage zählen über alle seine Tage. Die Zeiträume stehen im Tooltip der Zelle.": "Odczyt ręczny: każdy okres odczytu liczy się do miesiąca, w którym przypada większość jego dni, a stopniodni liczą się za wszystkie jego dni. Okresy są widoczne w podpowiedzi komórki.",
     "{count} Wert zum Entfernen markiert": {
       "source_other": "{count} Werte zum Entfernen markiert",
-      "one": "{count} wartość oznaczona do usunięcia",
-      "few": "{count} wartości oznaczone do usunięcia",
-      "many": "{count} wartości oznaczonych do usunięcia",
-      "other": "{count} wartości oznaczonej do usunięcia"
+      "one": "Oznaczono do usunięcia {count} wartość",
+      "few": "Oznaczono do usunięcia {count} wartości",
+      "many": "Oznaczono do usunięcia {count} wartości",
+      "other": "Oznaczono do usunięcia {count} wartości"
     },
     "{count} Wert wieder aktiv": {
       "source_other": "{count} Werte wieder aktiv",
-      "one": "{count} wartość znów aktywna",
-      "few": "{count} wartości znów aktywne",
-      "many": "{count} wartości znów aktywnych",
-      "other": "{count} wartości znów aktywnej"
+      "one": "Przywrócono {count} wartość",
+      "few": "Przywrócono {count} wartości",
+      "many": "Przywrócono {count} wartości",
+      "other": "Przywrócono {count} wartości"
     },
     "{count} Wert endgültig entfernt": {
       "source_other": "{count} Werte endgültig entfernt",
-      "one": "{count} wartość usunięta na stałe",
-      "few": "{count} wartości usunięte na stałe",
-      "many": "{count} wartości usuniętych na stałe",
-      "other": "{count} wartości usuniętej na stałe"
+      "one": "Trwale usunięto {count} wartość",
+      "few": "Trwale usunięto {count} wartości",
+      "many": "Trwale usunięto {count} wartości",
+      "other": "Trwale usunięto {count} wartości"
     },
     "{returning} Fehlwert": {
       "source_other": "{returning} Fehlwerte",
@@ -4775,17 +4775,17 @@
     },
     "Aktuell ist {count} Wert zur Löschung markiert.": {
       "source_other": "Aktuell sind {count} Werte zur Löschung markiert.",
-      "one": "Obecnie {count} wartość jest oznaczona do usunięcia.",
-      "few": "Obecnie {count} wartości są oznaczone do usunięcia.",
-      "many": "Obecnie {count} wartości jest oznaczonych do usunięcia.",
-      "other": "Obecnie {count} wartości jest oznaczone do usunięcia."
+      "one": "Obecnie do usunięcia oznaczono {count} wartość.",
+      "few": "Obecnie do usunięcia oznaczono {count} wartości.",
+      "many": "Obecnie do usunięcia oznaczono {count} wartości.",
+      "other": "Obecnie do usunięcia oznaczono {count} wartości."
     },
     "{count} Wert zur Löschung markiert · Bereinigung ausstehend": {
       "source_other": "{count} Werte zur Löschung markiert · Bereinigung ausstehend",
-      "one": "{count} wartość oznaczona do usunięcia · czyszczenie oczekuje",
-      "few": "{count} wartości oznaczone do usunięcia · czyszczenie oczekuje",
-      "many": "{count} wartości oznaczonych do usunięcia · czyszczenie oczekuje",
-      "other": "{count} wartości oznaczonej do usunięcia · czyszczenie oczekuje"
+      "one": "Oznaczono do usunięcia {count} wartość · oczekiwanie na czyszczenie",
+      "few": "Oznaczono do usunięcia {count} wartości · oczekiwanie na czyszczenie",
+      "many": "Oznaczono do usunięcia {count} wartości · oczekiwanie na czyszczenie",
+      "other": "Oznaczono do usunięcia {count} wartości · oczekiwanie na czyszczenie"
     },
     "Die Charge vom {label} wird zurückgenommen ({count} Wert).": {
       "source_other": "Die Charge vom {label} wird zurückgenommen ({count} Werte).",
@@ -4803,10 +4803,10 @@
     },
     "{count} Wert ist zur Löschung markiert.": {
       "source_other": "{count} Werte sind zur Löschung markiert.",
-      "one": "{count} wartość jest oznaczona do usunięcia.",
-      "few": "{count} wartości są oznaczone do usunięcia.",
-      "many": "{count} wartości jest oznaczonych do usunięcia.",
-      "other": "{count} wartości jest oznaczone do usunięcia."
+      "one": "Do usunięcia oznaczono {count} wartość.",
+      "few": "Do usunięcia oznaczono {count} wartości.",
+      "many": "Do usunięcia oznaczono {count} wartości.",
+      "other": "Do usunięcia oznaczono {count} wartości."
     },
     "{count} Aufruf": {
       "source_other": "{count} Aufrufe",
@@ -4838,10 +4838,10 @@
     },
     "Für {count} Entität wird der Ausschluss aufgehoben. Archiviert wird sie danach, wenn sie auf einem Weg ausgewählt ist.": {
       "source_other": "Für {count} Entitäten wird der Ausschluss aufgehoben. Archiviert werden sie danach, wenn sie auf einem Weg ausgewählt sind.",
-      "one": "Wykluczenie zostanie zniesione dla {count} encji. Będzie ona archiwizowana, jeśli zostanie wybrana w jakiś sposób.",
-      "few": "Wykluczenie zostanie zniesione dla {count} encji. Będą one archiwizowane, jeśli zostaną wybrane w jakiś sposób.",
-      "many": "Wykluczenie zostanie zniesione dla {count} encji. Będą one archiwizowane, jeśli zostaną wybrane w jakiś sposób.",
-      "other": "Wykluczenie zostanie zniesione dla {count} encji. Będą one archiwizowane, jeśli zostaną wybrane w jakiś sposób."
+      "one": "Wykluczenie zostanie cofnięte dla {count} encji. Encja będzie następnie archiwizowana, jeśli spełnia którekolwiek z kryteriów wyboru.",
+      "few": "Wykluczenie zostanie cofnięte dla {count} encji. Encje będą następnie archiwizowane, jeśli spełniają którekolwiek z kryteriów wyboru.",
+      "many": "Wykluczenie zostanie cofnięte dla {count} encji. Encje będą następnie archiwizowane, jeśli spełniają którekolwiek z kryteriów wyboru.",
+      "other": "Wykluczenie zostanie cofnięte dla {count} encji. Encje będą następnie archiwizowane, jeśli spełniają którekolwiek z kryteriów wyboru."
     },
     "&larr; Energiedashboard": "&larr; Panel energii",
     "Welche Abschnitte der druckbare Monats- und Jahresbericht enthält.": "Jakie sekcje zawiera raport miesięczny i roczny do druku.",
@@ -5069,7 +5069,7 @@
     "Jetzt neu starten": "Uruchom ponownie teraz",
     "Wirklich ALLE archivierten Werte von {entity} endgültig löschen? Hot Buffer, Monatsarchive, Rollups und Löschmarkierungen werden entfernt. Die Entität und ihre Konfiguration bleiben bestehen. Dies kann nicht rückgängig gemacht werden.": "Na pewno trwale usunąć WSZYSTKIE zarchiwizowane wartości {entity}? Bufor bieżących danych, archiwa miesięczne, agregaty i znaczniki usunięcia zostaną usunięte. Encja i jej konfiguracja pozostają. Tego nie można cofnąć.",
     "Entität {entity} vollständig aus Zeitarchiv entfernen? Alle Werte und ihre individuelle Zeitarchiv-Konfiguration werden endgültig gelöscht. Wenn die Home-Assistant-Integration diese Entität weiter sendet, wird sie automatisch neu angelegt. Dies kann nicht rückgängig gemacht werden.": "Całkowicie usunąć encję {entity} z Zeitarchiv? Wszystkie wartości i jej indywidualna konfiguracja Zeitarchiv zostaną trwale usunięte. Jeśli integracja Home Assistant nadal będzie wysyłać tę encję, zostanie ona automatycznie utworzona ponownie. Tego nie można cofnąć.",
-    "{rows} Datenpunkte werden von {source} nach {target} übertragen.": "{rows} punktów danych zostanie przeniesionych z {source} do {target}.",
+    "{rows} Datenpunkte werden von {source} nach {target} übertragen.": "Liczba punktów danych do przeniesienia: {rows} (z {source} do {target}).",
     "Bei überschneidenden Zeitstempeln gewinnt dabei die Quelle.": "Przy nakładających się znacznikach czasu wygrywa źródło.",
     "Anschließend wird {source} vollständig aus Zeitarchiv entfernt. Dies kann nicht rückgängig gemacht werden.": "Następnie {source} zostanie całkowicie usunięte z Zeitarchiv. Tego nie można cofnąć.",
     "Anschließend werden die Datenpunkte von {source} gelöscht (Konfiguration bleibt erhalten). Dies kann nicht rückgängig gemacht werden.": "Następnie punkty danych {source} zostaną usunięte (konfiguracja zostaje zachowana). Tego nie można cofnąć.",
@@ -5388,7 +5388,7 @@
     "Anfang": "Początek",
     "Ende": "Koniec",
     "Von und Bis leer: komplette Historie": "Od i Do puste: pełna historia",
-    "größte Datei: {n} Zeilen": "największy plik: {n} wierszy",
+    "größte Datei: {n} Zeilen": "największy plik — liczba wierszy: {n}",
     "(zu groß)": "(za duży)",
     "Rohwerte werden unverändert übernommen.": "Wartości surowe są eksportowane bez zmian.",
     "Mittelwert je Intervall, bei Zählern und Schaltern der letzte Wert des Intervalls.": "Średnia na interwał, dla liczników i przełączników ostatnia wartość interwału.",
@@ -5397,7 +5397,7 @@
     "Mehrere Entitäten: Du bekommst ein ZIP mit je einer CSV.": "Kilka encji: otrzymasz ZIP z osobnym plikiem CSV dla każdej.",
     "Eine Entität: Du bekommst direkt eine CSV.": "Jedna encja: otrzymasz bezpośrednio plik CSV.",
     "Umfang": "Rozmiar",
-    "{rows} Zeilen, ca. {size}": "{rows} wierszy, ok. {size}",
+    "{rows} Zeilen, ca. {size}": "Liczba wierszy: {rows}, ok. {size}",
     "als ZIP": "jako ZIP",
     "Größte Datei: {worst} von {limit} Zeilen": "Największy plik: {worst} z {limit} wierszy",
     "{n} ausgewählt": "Wybrano: {n}",
@@ -5750,7 +5750,7 @@
     "Vorschlag": "Propozycja",
     "Die Temperaturen konnten nicht geladen werden.": "Nie udało się wczytać danych o temperaturze.",
     "Alle Blöcke dieser Gruppe sind in der Einrichtung ausgeblendet.": "Wszystkie bloki tej grupy są ukryte w konfiguracji.",
-    "{n} Tage": "Dni: {n}",
+    "{n} Tage": "Liczba dni: {n}",
     "+{n} weitere": "+{n} więcej",
     "1 gemeinsame CSV-Datei": "1 wspólny plik CSV",
     "Alle Entitäten stehen in einer CSV.": "Wszystkie encje są w jednym pliku CSV.",
@@ -5955,8 +5955,8 @@
     "{delta} % zu {other}": "{delta} % wobec {other}",
     "unter {limit} °C Heizgrenze": "poniżej temperatury granicznej ogrzewania {limit} °C",
     "Gradtagzahl": "Stopniodni grzewcze",
-    "Maximal {max} Entitäten pro Chart.": "Maksymalnie {max} encji na wykres.",
-    "Maximal {max} Entitäten pro Chart. Bitte Entitäten entfernen, bevor du speicherst.": "Maksymalnie {max} encji na wykres. Usuń encje przed zapisaniem.",
+    "Maximal {max} Entitäten pro Chart.": "Limit liczby encji na wykresie: {max}.",
+    "Maximal {max} Entitäten pro Chart. Bitte Entitäten entfernen, bevor du speicherst.": "Limit liczby encji na wykresie: {max}. Usuń nadmiarowe encje przed zapisaniem.",
     "Die Verbraucher konnten nicht geladen werden.": "Nie można było wczytać odbiorników.",
     "Hinweis: {text}": "Uwaga: {text}",
     "Verbrauch (Bilanz)": "Zużycie (bilans)",
@@ -6126,10 +6126,10 @@
     },
     "Gruppe „{name}“ wird von {count} Verbraucher verwendet. Beim Löschen wird dort nur die Gruppen-Zuordnung entfernt, die Verbraucher selbst bleiben erhalten.": {
       "source_other": "Gruppe „{name}“ wird von {count} Verbrauchern verwendet. Beim Löschen wird dort nur die Gruppen-Zuordnung entfernt, die Verbraucher selbst bleiben erhalten.",
-      "one": "Grupa „{name}” jest używana przez {count} odbiornik. Przy usuwaniu zostanie tam usunięte tylko przypisanie do grupy, sam odbiornik pozostanie.",
-      "few": "Grupa „{name}” jest używana przez {count} odbiorniki. Przy usuwaniu zostanie tam usunięte tylko przypisanie do grupy, same odbiorniki pozostaną.",
-      "many": "Grupa „{name}” jest używana przez {count} odbiorników. Przy usuwaniu zostanie tam usunięte tylko przypisanie do grupy, same odbiorniki pozostaną.",
-      "other": "Grupa „{name}” jest używana przez {count} odbiornika. Przy usuwaniu zostanie tam usunięte tylko przypisanie do grupy, same odbiorniki pozostaną."
+      "one": "Do grupy „{name}” przypisano {count} odbiornik. Usunięcie grupy cofa jedynie przypisanie; sam odbiornik pozostanie.",
+      "few": "Do grupy „{name}” przypisano {count} odbiorniki. Usunięcie grupy cofa jedynie przypisanie; same odbiorniki pozostaną.",
+      "many": "Do grupy „{name}” przypisano {count} odbiorników. Usunięcie grupy cofa jedynie przypisanie; same odbiorniki pozostaną.",
+      "other": "Do grupy „{name}” przypisano {count} odbiornika. Usunięcie grupy cofa jedynie przypisanie; same odbiorniki pozostaną."
     },
     "Zwischenzähler · {count} Gerät": {
       "source_other": "Zwischenzähler · {count} Geräte",
@@ -6154,17 +6154,17 @@
     },
     "Raum „{name}“ wird von {count} Sensor verwendet. Beim Löschen wird nur die Raum-Zuordnung von Hand entfernt; der Sensor nimmt wieder den Raum aus Home Assistant oder steht unter „Ohne Raum“.": {
       "source_other": "Raum „{name}“ wird von {count} Sensoren verwendet. Beim Löschen wird nur die Raum-Zuordnung von Hand entfernt; die Sensoren nehmen wieder den Raum aus Home Assistant oder stehen unter „Ohne Raum“.",
-      "one": "Pomieszczenie „{name}” jest używane przez {count} sensor. Przy usuwaniu zostanie usunięte tylko ręczne przypisanie pomieszczenia; sensor znów przejmie pomieszczenie z Home Assistant albo trafi do „Bez pomieszczenia”.",
-      "few": "Pomieszczenie „{name}” jest używane przez {count} sensory. Przy usuwaniu zostanie usunięte tylko ręczne przypisanie pomieszczenia; sensory znów przejmą pomieszczenie z Home Assistant albo trafią do „Bez pomieszczenia”.",
-      "many": "Pomieszczenie „{name}” jest używane przez {count} sensorów. Przy usuwaniu zostanie usunięte tylko ręczne przypisanie pomieszczenia; sensory znów przejmą pomieszczenie z Home Assistant albo trafią do „Bez pomieszczenia”.",
-      "other": "Pomieszczenie „{name}” jest używane przez {count} sensora. Przy usuwaniu zostanie usunięte tylko ręczne przypisanie pomieszczenia; sensory znów przejmą pomieszczenie z Home Assistant albo trafią do „Bez pomieszczenia”."
+      "one": "Do pomieszczenia „{name}” przypisano {count} czujnik. Usunięcie pomieszczenia cofa jedynie ręczne przypisanie; czujnik ponownie przejmie pomieszczenie z Home Assistant lub trafi do sekcji „Bez pomieszczenia”.",
+      "few": "Do pomieszczenia „{name}” przypisano {count} czujniki. Usunięcie pomieszczenia cofa jedynie ręczne przypisanie; czujniki ponownie przejmą pomieszczenie z Home Assistant lub trafią do sekcji „Bez pomieszczenia”.",
+      "many": "Do pomieszczenia „{name}” przypisano {count} czujników. Usunięcie pomieszczenia cofa jedynie ręczne przypisanie; czujniki ponownie przejmą pomieszczenie z Home Assistant lub trafią do sekcji „Bez pomieszczenia”.",
+      "other": "Do pomieszczenia „{name}” przypisano {count} czujnika. Usunięcie pomieszczenia cofa jedynie ręczne przypisanie; czujniki ponownie przejmą pomieszczenie z Home Assistant lub trafią do sekcji „Bez pomieszczenia”."
     },
     "{count} Sensor": {
       "source_other": "{count} Sensoren",
-      "one": "{count} sensor",
-      "few": "{count} sensory",
-      "many": "{count} sensorów",
-      "other": "{count} sensora"
+      "one": "{count} czujnik",
+      "few": "{count} czujniki",
+      "many": "{count} czujników",
+      "other": "{count} czujnika"
     },
     "{count} Entität ausgewählt": {
       "source_other": "{count} Entitäten ausgewählt",
